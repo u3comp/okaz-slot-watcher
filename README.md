@@ -35,6 +35,7 @@ DOM構造やlabelが不明なら `UNKNOWN` とします。
 - Workflow: `.github/workflows/availability-watcher.yml`
 - 手動モード: `normal`、`discord_test`、`line_test`、`diagnostic`
 - 定期実行はRepository Variable `WATCHER_ENABLED=true` のときだけ有効です。
+- 定期実行（schedule）は2026-12-15に停止しました（Hub #753）。監視対象の日時は過ぎており、5分間隔の定期実行がcutoff後もrunner分を消費し続けていたためです。新しい対象日時を設定する場合は、schedule（30分間隔以上を推奨）を復旧してください。手動実行（workflow_dispatch）は継続利用できます。
 - LINE通知はRepository Variable `LINE_ENABLED=true` のときだけ有効です。
   未設定またはtrue以外の場合もDiscord監視は継続します。
 - 多重実行は`concurrency`で直列化し、各監視runは4分でtimeoutします。
