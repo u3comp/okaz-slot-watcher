@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-25
+
+### Removed
+
+- GitHub Actions + Python 版の監視（`watcher/`、`availability-watcher.yml`、requirements、Python のテスト）を除去（Hub #872）。対象日時は過ぎ、workflow は停止済みだった
+- PowerShell スクリプトと本番設定を守るテストは `cloudflare-worker/tests/operations.test.ts` へ移した。ログイン済みの wrangler が要る 3 件と、テスト内の模型だけを確かめていた 2 件は移していない
+
 ## [Unreleased] — 2026-08-05 JST
 
 ### Added

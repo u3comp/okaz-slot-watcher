@@ -49,6 +49,8 @@
 
 ### GitHub Actions Path
 
+> 2026-12-25: この経路（Python watcher と `availability-watcher.yml`）は除去した。以下は 2026-08-06 時点の記録。
+
 `schedule / workflow_dispatch`
 → `gate`
 → `cutoff判定`

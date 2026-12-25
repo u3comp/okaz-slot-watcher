@@ -53,6 +53,8 @@ Cloudflare Versionの承認済みIDがない場合は、推測でDeployせずHum
 
 ## Candidate route tests（feature branch only）
 
+> 2026-12-25: 下の `availability-watcher.yml` は Python 版と一緒に除去した。この試験は記録として残し、再実行はできない。
+
 Production候補VersionのUploadとPreview `/health`が成功しても、remote mainにdestination overrideがない場合は実送信しない。Human承認後に`feat/line-destination-routing`だけをpushし、branch上のWorkflow入力を読み取り確認してから次を各1回だけ実行する。
 
 ```powershell

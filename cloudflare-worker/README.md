@@ -1,6 +1,6 @@
 # Okaz Slot Watcher - Cloudflare Workers版
 
-GitHub Actions版とは独立した実装です。Playwright、Browser Run、商品ページHTML取得は使用せず、Ecwidの公開された
+2026-12-25に除去したGitHub Actions版（Python）とは独立した実装です。Playwright、Browser Run、商品ページHTML取得は使用せず、Ecwidの公開された
 `catalog/product/overrides` APIへ4枠それぞれPOSTして判定します。
 
 ## 初期安全設定

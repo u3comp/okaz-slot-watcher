@@ -1,1 +1,0 @@
-"""Okaz Design availability watcher."""
